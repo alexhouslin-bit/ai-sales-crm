@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 30% 97%;
+  --foreground: 222 28% 10%;
+  --card: 0 0% 100%;
+  --muted: 220 14% 94%;
+  --border: 220 13% 88%;
+  --primary: 224 76% 48%;
+  --accent: 168 70% 35%;
+  --success: 153 64% 37%;
+  --warning: 35 92% 50%;
+}
+
+.dark {
+  --background: 222 24% 8%;
+  --foreground: 210 35% 96%;
+  --card: 222 22% 12%;
+  --muted: 222 18% 17%;
+  --border: 222 16% 22%;
+  --primary: 224 92% 68%;
+  --accent: 170 74% 46%;
+  --success: 153 70% 45%;
+  --warning: 40 94% 58%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.18);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--border)) transparent;
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 999px;
+}
+
+.premium-surface {
+  background:
+    linear-gradient(180deg, hsl(var(--card) / 0.92), hsl(var(--card) / 0.78)),
+    radial-gradient(circle at top left, hsl(var(--primary) / 0.12), transparent 34%);
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 16px 60px -42px rgb(15 23 42 / 0.7);
+  backdrop-filter: blur(16px);
+}
